@@ -4,6 +4,10 @@ Here are our naming conventions:
 
 variables should be camelCase.
 
+components should be PascalCase.
+
+file names should be using PascalCase.
+
 Environment Variable CONSTANTS should be ALL CAPS with an underscore between words. like URI
 
 Classes should be Capitalized.
@@ -12,12 +16,14 @@ Interfaces should be Capitalized.
 
 Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent.
 
+Tests should be in the test folder organized into their own folder name.
 # Code Conventions:
 https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
 For each function, be sure to add a multiline comment like so:
 ```js
 /**
  * Some info
+ * 
  * @constructor
  * @param {string} title - The title of the book
  */
