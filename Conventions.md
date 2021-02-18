@@ -4,6 +4,8 @@ Here are our naming conventions:
 
 variables should be camelCase.
 
+functions should be camelCase.
+
 components should be PascalCase.
 
 file names should be using PascalCase, however test files should be PascalCase.test.extension 
@@ -32,3 +34,11 @@ For each function, be sure to add a multiline comment like so:
 ```
 
 Jest tests don't need comments, but it would be helpful to add in comments for the mocks. 
+
+# Git Convention
+
+Squash before merging to dev. You don't need to squash merges before you merge to your own group's branch.
+
+Peer review with 2 people in your group.
+
+Merge dev into main after MVP. 
