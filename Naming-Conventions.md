@@ -8,4 +8,4 @@ Classes should be Capitalized.
 
 Interfaces should be Capitalized.
 
-Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestcomponent.
+Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent.
