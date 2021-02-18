@@ -2,10 +2,10 @@ Here are our naming conventions:
 
 variables should be camelCase.
 
-Constants should be ALL CAPS with an underscore between words.
+Environment Variable CONSTANTS should be ALL CAPS with an underscore between words. like URI
 
-Classes should be capitalized.
+Classes should be Capitalized.
 
-Interfacees should be capitalized.
+Interfaces should be Capitalized.
 
 Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestcomponent.
