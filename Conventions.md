@@ -17,6 +17,8 @@ Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jo
 For each function, be sure to add a multiline comment like so:
 ```js
 /**
-@params
-/
+ * Some info
+ * @constructor
+ * @param {string} title - The title of the book
+ */
 ```
