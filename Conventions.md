@@ -13,7 +13,7 @@ Interfaces should be Capitalized.
 Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent.
 
 # Code Conventions:
-
+https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
 For each function, be sure to add a multiline comment like so:
 ```js
 /**
