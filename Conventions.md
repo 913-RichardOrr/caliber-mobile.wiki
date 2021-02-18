@@ -6,7 +6,7 @@ variables should be camelCase.
 
 components should be PascalCase.
 
-file names should be using PascalCase.
+file names should be using PascalCase, however test files should be PascalCase.test.extension 
 
 Environment Variable CONSTANTS should be ALL CAPS with an underscore between words. like URI
 
