@@ -1,4 +1,4 @@
-Naming Conventions:
+#Naming Conventions:
 
 Here are our naming conventions:
 
@@ -12,9 +12,10 @@ Interfaces should be Capitalized.
 
 Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent.
 
-Code conventions:
+#Code conventions:
 
 For each function, be sure to add a multiline comment like so:
 ```/**
 @params
-/```
+/
+```
