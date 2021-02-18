@@ -14,7 +14,9 @@ Classes should be Capitalized.
 
 Interfaces should be Capitalized.
 
-Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent.
+Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jonathanBatchesTestComponent. 
+Bugfix branches don't need your name on it.
+Large features don't need your name on it.
 
 Tests should be in the test folder organized into their own folder name.
 # Code Conventions:
@@ -28,3 +30,5 @@ For each function, be sure to add a multiline comment like so:
  * @param {string} title - The title of the book
  */
 ```
+
+Jest tests don't need comments, but it would be helpful to add in comments for the mocks. 
