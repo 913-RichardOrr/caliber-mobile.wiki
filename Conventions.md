@@ -15,7 +15,8 @@ Branches should be named like so: yourfirstfullnameBranchnameFeaturename e.g. jo
 # Code conventions:
 
 For each function, be sure to add a multiline comment like so:
-```/**
+```js
+/**
 @params
 /
 ```
