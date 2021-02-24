@@ -37,8 +37,9 @@ Jest tests don't need comments, but it would be helpful to add in comments for t
 
 # Git Convention
 
-Squash before merging to dev. You don't need to squash merges before you merge to your own group's branch.
+* Squash before merging to dev. You don't need to squash merges before you merge to your own group's branch. 
+* If you are done with that branch, delete the branch afterwards. 
 
-Peer review with 2 people in your group.
+* Peer review with 2 people in your group.
 
-Merge dev into main after MVP. 
+* Merge dev into main after MVP. 
